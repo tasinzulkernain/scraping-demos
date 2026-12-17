@@ -1,0 +1,18 @@
+[
+  {
+    "name": "books-demo",
+    "url": "https://books.toscrape.com/catalogue/category/books/mystery_3/index.html",
+    "rules": {
+      "products": {
+        "selector": "article.product_pod",
+        "type": "list",
+        "output": {
+          "name": {"selector": "h3 a", "output": "@title"},
+          "price": ".price_color",
+          "stock": ".availability",
+          "link": {"selector": "h3 a", "output": "@href"}
+        }
+      }
+    }
+  }
+]
